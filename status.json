@@ -1,9 +1,10 @@
 {
   "data": {
-    "updated": "2026-12-09T09:16:14.242Z",
+    "updated": "2026-12-09T09:40:40.811Z",
     "keys": {
-      "L20261209-D3F699": "active"
+      "L20261209-D3F699": "active",
+      "BETA-20261209-0883": "active"
     }
   },
-  "sig": "t4Ribo7VZyaEN2H8tUi1ZDMnPKrEZXCguU63xfRZ3nh5mQfiQJzXK7Gp-gGeUBEYzwKAwS9Gqj8XJ-PWWX3_CA"
+  "sig": "WMPlr44JrJW_p38-byljfz7_nDKBCfnLSxldz3S_WYKQiSRUy6DWd4AMeqi1S-rBfgQMs1KrGbQRmwgI9ncNDQ"
 }
